@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Database (contains personal data, don't commit)
+pdptool.db
+
+# API keys (NEVER commit)
+pdptool_config.json
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Large binary files (don't commit to git)
+*.jpg
+*.png
+*.pdf
+*.pptx
+*.docx
+
+# Temp files
+*.tmp
+*.log
+_pdf_preview/
+_pdf_test*.pdf
+_test_*.py
+_out.pdf
+
+# Node (if any — PPT generation scripts)
+node_modules/
+package-lock.json
+create_ppt.js
+package.json
+
+# Render
+render.yaml

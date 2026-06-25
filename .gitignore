@@ -8,6 +8,7 @@ build/
 
 # Database (contains personal data, don't commit)
 pdptool.db
+pdptool_fresh.db
 
 # API keys (NEVER commit)
 pdptool_config.json
@@ -37,6 +38,16 @@ node_modules/
 package-lock.json
 create_ppt.js
 package.json
+
+# Personal data — resumes, grades, exports, defense materials
+files/
+familywhokonws/
+*.xlsx
+个人简历.docx
+PDPTool_答辩*.md
+PDPTool_答辩*.pptx
+Q&A.md
+pre.md
 
 # Render
 render.yaml

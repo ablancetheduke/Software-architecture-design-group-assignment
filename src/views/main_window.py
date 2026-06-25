@@ -25,6 +25,7 @@ from .course_view import CourseView
 from .dashboard_view import DashboardView
 from .experience_view import ExperienceView
 from .gpa_view import GpaView
+from .graduate_view import GraduateView
 from .internship_view import InternshipView
 from .resume_view import ResumeView
 from .settings_view import SettingsView
@@ -55,6 +56,7 @@ PAGES = [
 
 OTHER_FEATURES = [
     ("coding_practice", "面试备战", CodingPracticeView),
+    ("graduate",       "升学规划", GraduateView),
 ]
 
 SETTINGS_KEY   = "settings"
@@ -332,6 +334,10 @@ class MainWindow(QMainWindow):
         if iv:
             iv.data_changed.connect(dv.refresh)
             iv.data_changed.connect(rv.refresh)
+
+        grad_v = self._page_views.get("graduate")
+        if grad_v:
+            grad_v.data_changed.connect(dv.refresh)
 
     # ── navigation ─────────────────────────────────────────────────
 
